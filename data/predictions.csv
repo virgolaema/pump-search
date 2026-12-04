@@ -376,3 +376,4 @@ ts,ticker,price,prev_close,pct,burst,rvol,st_rate,st_bull,trending,session,score
 2026-11-27T17:30:05Z,STIM,1.7,1.495,13.71,8.42,1.21,10.0,1.0,False,reg,2,st_rate 10/h; vol x8
 2026-12-03T11:50:06Z,CDT,0.1792,0.1876,-4.48,0.0,,31.0,0.67,False,pre,1,st_rate 31/h
 2026-12-04T10:10:06Z,ANVS,1.43,1.3587,5.25,0.0,,11.0,0.87,False,pre,1,st_rate 11/h
+2026-12-04T20:50:06Z,MIRA,0.1564,0.1486,5.22,32.3,87.08,13.0,1.0,False,reg,2,st_rate 13/h; vol x32
