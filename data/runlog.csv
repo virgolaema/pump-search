@@ -3085,3 +3085,4 @@ ts,universe,priced,st_status,st_calls,flags
 2026-12-03T12:20:06Z,592,391,error:ReadTimeout,3,0
 2026-12-03T12:30:06Z,592,410,ok,21,0
 2026-12-04T09:00:06Z,595,0,ok,1,0
+2026-12-04T09:10:06Z,595,138,ok,21,0
