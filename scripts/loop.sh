@@ -23,7 +23,9 @@ commit() {
 ny_now() { python -c "from datetime import datetime; from zoneinfo import ZoneInfo; t = datetime.now(ZoneInfo('America/New_York')); print(t.isoweekday(), t.hour, t.minute)"; }
 
 mkdir -p logs
+[ -f STOP ] && { echo "STOP file present, exiting"; exit 0; }
 while [ $SECONDS -lt $end ]; do
+  sync; [ -f STOP ] && { echo "STOP file present, exiting"; break; }
   read -r dow hour min <<< "$(ny_now)"
   # if the Python call fails, fall back to UTC-5 so collection never stops silently
   [ -z "${min:-}" ] && read -r dow hour min <<< "$(date -u -d '5 hours ago' +'%u %-H %-M')"

@@ -8,11 +8,6 @@ on:
       minutes:
         description: loop length in minutes
         default: "340"
-  push:
-    branches: [main]
-    paths: [".github/workflows/loop.yml", "scripts/loop.sh"]
-  schedule:
-    - cron: "7 */6 * * *"          # backstop restart, in case GitHub's scheduler starts working here
 concurrency:
   group: loop
   cancel-in-progress: false
